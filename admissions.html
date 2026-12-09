@@ -1,0 +1,151 @@
+<!doctype html>
+<!--
+  Bright Future School — Website #16 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Admissions Open 2027 — Apply Online | Bright Future School #16</title>
+<meta name="description" content="Apply for admission at Bright Future School, Lahore — pick a class, see the first payment live, get an admission reference and WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="emergency-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Admissions Open 2027</b> — Playgroup to Class 9. Apply by 15 December 2026.</span>
+    <span>Admissions: <a href="tel:+923007654321">0300 765 4321</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="Bright Future School home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
+      </span>
+      <span><b>Bright Future</b><small>SCHOOL · LAHORE</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="classes.html" data-page="classes">Classes</a>
+      <a href="fees.html" data-page="fees">Fees</a>
+      <a href="admissions.html" data-page="admissions" class="active">Admissions</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #16</span>
+    <a class="btn btn-primary" href="admissions.html">Apply for Admission</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Admissions Open 2027</span><h1>Apply for admission in two minutes</h1><p class="lead">Pick your child's class and see the first payment instantly — then we call you within 2 working days to arrange the entry test and a campus visit.</p></div></div>
+<!-- ADMISSIONS -->
+<section class="block alt" id="apply">
+  <div class="wrap">
+    <div class="steps" aria-label="How admission works">
+      <div class="step"><b>1</b><span><strong>Fill in the form</strong><small>Student and parent details, and the class you are applying for.</small></span></div>
+      <div class="step"><b>2</b><span><strong>See your fee estimate live</strong><small>First payment updates as you pick a class, transport or sibling discount.</small></span></div>
+      <div class="step"><b>3</b><span><strong>Submit &amp; get your reference</strong><small>We call within 2 working days — or tap WhatsApp to send it instantly.</small></span></div>
+    </div>
+    <div class="book-grid">
+      <form class="panel" id="admForm" novalidate>
+        <h3>Admission application</h3>
+        <p class="sub">Fields marked * are required. Entry tests for the 2027 session are on Saturday, 20 December 2026.</p>
+        <div class="f-grid">
+          <div><label class="fl" for="studentName">Student's name *</label><input id="studentName" required placeholder="e.g. Ayesha Khan" /></div>
+          <div><label class="fl" for="parentName">Parent / Guardian name *</label><input id="parentName" required placeholder="e.g. Hassan Raza" /></div>
+          <div><label class="fl" for="phone">Mobile number *</label><input id="phone" required inputmode="tel" placeholder="03XX XXXXXXX" /></div>
+          <div><label class="fl" for="classGroup">Applying for class *</label>
+            <select id="classGroup">
+              <option value="playgroup" data-label="Playgroup &amp; Nursery">Playgroup &amp; Nursery — Rs. 4,500 / month</option>
+              <option value="prep" data-label="KG — Kindergarten">KG — Kindergarten — Rs. 5,000 / month</option>
+              <option value="primary" data-label="Primary (Class 1 – 5)" selected>Primary (Class 1 – 5) — Rs. 6,500 / month</option>
+              <option value="middle" data-label="Middle (Class 6 – 8)">Middle (Class 6 – 8) — Rs. 8,000 / month</option>
+              <option value="matric" data-label="Matric (Class 9 – 10)">Matric (Class 9 – 10) — Rs. 10,000 / month</option>
+            </select>
+          </div>
+          <div><label class="fl" for="prevSchool">Previous school (if any)</label><input id="prevSchool" placeholder="e.g. City Grammar School" /></div>
+          <div><label class="fl" for="dob">Student's date of birth</label><input type="date" id="dob" /></div>
+          <div class="full">
+            <label style="display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;cursor:pointer"><input type="checkbox" id="transport" style="width:auto" /> School transport needed (+ Rs. 3,500 / month)</label>
+            <label style="display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;cursor:pointer;margin-top:10px"><input type="checkbox" id="sibling" style="width:auto" /> Sibling already studies here (10% off monthly fee)</label>
+          </div>
+          <div class="full"><label class="fl" for="notes">Anything we should know? (interests, medical needs, questions)</label><textarea id="notes" rows="3" placeholder="e.g. Ayesha loves reading and art. She has a mild dust allergy…"></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Submit Application →</button>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:14px"><a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener">Send application on WhatsApp →</a></p>
+      </form>
+
+      <aside class="summary" aria-label="Fee estimate">
+        <h3>Your first payment estimate</h3>
+        <div class="sum-row"><span>Class</span><b id="sumClass">Primary (Class 1 – 5)</b></div>
+        <div class="sum-row"><span>Monthly fee</span><b id="sumMonthly">Rs. 6,500</b></div>
+        <div class="sum-row"><span>Admission form</span><b>Rs. 1,000</b></div>
+        <div class="sum-row"><span>Admission fee (one-time)</span><b id="sumAdmission">Rs. 10,000</b></div>
+        <div class="sum-row"><span>Security deposit (refundable)</span><b id="sumSecurity">Rs. 5,000</b></div>
+        <div class="sum-row"><span>Annual charges</span><b id="sumAnnual">Rs. 6,000</b></div>
+        <div class="sum-row"><span>School transport</span><b id="sumTransport">Not selected</b></div>
+        <div class="sum-row"><span>Sibling discount (10%)</span><b id="sumDiscount">—</b></div>
+        <div class="sum-total"><span>First payment</span><span id="sumTotal">Rs. 28,500</span></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Estimate only — the office confirms the final amount with your admission letter. The security deposit is fully refundable when your child leaves the school.</p>
+        <hr style="border:0;border-top:1px dashed color-mix(in srgb, var(--teal) 30%, transparent);margin:18px 0" />
+        <h3 style="font-size:16px">Need help applying?</h3>
+        <p style="font-size:14.5px;margin:6px 0 12px">Call or WhatsApp the admissions office and we'll help you apply.</p>
+        <a class="btn btn-ghost" href="tel:+923007654321" style="width:100%;justify-content:center">☎ 0300 765 4321 (Admissions)</a>
+      </aside>
+    </div>
+  </div>
+</section>
+<!-- DOCUMENTS -->
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="chip">What to Bring</span>
+      <h2>Documents needed for admission</h2>
+    </div>
+    <div class="svc-grid">
+      <article class="svc"><div class="icon"><span style="font-size:26px">📄</span></div><h3>Birth Certificate</h3><p>Copy of the child's B-Form or birth certificate, plus 2 passport-size photographs.</p></article>
+      <article class="svc"><div class="icon"><span style="font-size:26px">🪪</span></div><h3>Parent's CNIC</h3><p>Copy of the father or guardian's CNIC, and the mother's CNIC if available.</p></article>
+      <article class="svc"><div class="icon"><span style="font-size:26px">📋</span></div><h3>Previous Report Card</h3><p>Last class report card or school leaving certificate, for Class 1 and above.</p></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Bright Future School</h4>
+        <p>Playgroup to Class 10 in Johar Town, Lahore — small classes, caring teachers and honest fees. Where bright futures begin.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Admissions:</b><br /><a href="tel:+923007654321" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 765 4321</a></p>
+      </div>
+      <div><h4>Classes</h4>
+        <a href="classes.html">Montessori (Playgroup–KG)</a><a href="classes.html">Primary (Class 1–5)</a><a href="classes.html">Middle (Class 6–8)</a><a href="classes.html">Matric (Class 9–10)</a><a href="fees.html">Fee Structure</a>
+      </div>
+      <div><h4>School</h4>
+        <a href="about.html">Meet Our Teachers</a><a href="index.html#notices">Notice Board</a><a href="admissions.html">Apply for Admission</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923007654321">0300 765 4321 (Admissions)</a><a href="mailto:admissions@brightfutureschool.pk">admissions@brightfutureschool.pk</a><a href="contact.html">Main Boulevard, Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Bright Future School. All rights reserved.</span>
+      <span>Website #16 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
